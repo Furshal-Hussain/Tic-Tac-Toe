@@ -1,0 +1,68 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    text-align: center;
+    background: radial-gradient(circle, #1b1b2f, #0f0f1a);
+    color: white;
+}
+
+h1 {
+    margin-top: 20px;
+    color: #00ffcc;
+    text-shadow: 0 0 10px #00ffcc;
+}
+
+h2 {
+    color: #aaa;
+}
+
+.board {
+    display: grid;
+    grid-template-columns: repeat(3, 110px);
+    grid-gap: 10px;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+.cell {
+    width: 110px;
+    height: 110px;
+    background: #1a1a2e;
+    border-radius: 12px;
+    font-size: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: 0.2s;
+    box-shadow: 0 0 10px rgba(0,255,204,0.1);
+}
+
+.cell:hover {
+    transform: scale(1.05);
+    background: #252547;
+    box-shadow: 0 0 15px #00ffcc55;
+}
+
+button {
+    margin-top: 25px;
+    padding: 10px 25px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    background: #00ffcc;
+    color: black;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 15px #00ffcc;
+}
+
+/* winner highlight */
+.win {
+    background: #00ffcc !important;
+    color: black;
+}
